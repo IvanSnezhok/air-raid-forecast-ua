@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-11-29T20:25:13+00:00",
+ "updated_at": "2026-11-29T20:36:07+00:00",
  "source": "pipeline",
- "origin": "2026-11-29T20:22Z",
- "issued_at": "2026-11-29T20:22:21Z",
- "last_poll": "2026-11-29T20:21:49Z",
+ "origin": "2026-11-29T20:32Z",
+ "issued_at": "2026-11-29T20:32:25Z",
+ "last_poll": "2026-11-29T20:31:34Z",
  "dataset_end": "2026-11-29T06:17Z",
- "record_complete_until": "2026-11-29T20:21Z",
+ "record_complete_until": "2026-11-29T20:31Z",
  "model": {
   "trained_until": "2026-11-29T06:00:00+00:00",
   "trained_at": "2026-11-29T13:46:07.397286+00:00",
@@ -18,18 +18,18 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 37,
+  "n_active": 28,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-11-29T20:22Z",
+ "threat_type_origin": "2026-11-29T20:32Z",
  "verification": {
-  "n_verified": 181824,
+  "n_verified": 181632,
   "pending": 3072,
   "by_label_source": {
-   "dataset": 166848,
-   "store": 14976
+   "dataset": 166464,
+   "store": 15168
   },
   "windows": {
    "24h": [
@@ -38,70 +38,70 @@
      "horizon_h": 1,
      "n": 3024,
      "n_origins": 126,
-     "brier_model": 0.19300551824404763,
-     "brier_clim": 0.21360329490410052,
-     "skill_vs_clim": 0.09643005118109471,
-     "hit_rate_at_0.5": 0.7457010582010583
+     "brier_model": 0.19253434266203703,
+     "brier_clim": 0.21364970255291008,
+     "skill_vs_clim": 0.0988316840068797,
+     "hit_rate_at_0.5": 0.7466931216931217
     },
     {
      "target": "onset",
      "horizon_h": 3,
      "n": 2784,
      "n_origins": 116,
-     "brier_model": 0.1856592932507184,
-     "brier_clim": 0.18960142908764369,
-     "skill_vs_clim": 0.020791698965006433,
-     "hit_rate_at_0.5": 0.7198275862068966
+     "brier_model": 0.1854815037320402,
+     "brier_clim": 0.18916528376795974,
+     "skill_vs_clim": 0.019473869425418844,
+     "hit_rate_at_0.5": 0.7205459770114943
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20136,
-     "n_origins": 839,
-     "brier_model": 0.18681224639749702,
-     "brier_clim": 0.185713886003675,
-     "skill_vs_clim": -0.005914261003618693,
-     "hit_rate_at_0.5": 0.7587902264600715
+     "n": 20160,
+     "n_origins": 840,
+     "brier_model": 0.18674567341964285,
+     "brier_clim": 0.18568184480357142,
+     "skill_vs_clim": -0.005729308738809724,
+     "hit_rate_at_0.5": 0.7589285714285714
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 19896,
-     "n_origins": 829,
-     "brier_model": 0.165605897291918,
-     "brier_clim": 0.17347613977734216,
-     "skill_vs_clim": 0.04536786727861064,
-     "hit_rate_at_0.5": 0.7408524326497788
+     "n": 19920,
+     "n_origins": 830,
+     "brier_model": 0.16555870621636548,
+     "brier_clim": 0.17340826102811246,
+     "skill_vs_clim": 0.045266325636438065,
+     "hit_rate_at_0.5": 0.7410140562248996
     }
    ]
   }
  },
  "calibration": {
   "n_active": 1,
-  "fitted_at": "2026-11-29T20:22:37+00:00",
+  "fitted_at": "2026-11-29T20:32:50+00:00",
   "applied_to_this_forecast": 1
  },
  "steps_s": {
-  "setup": 19.9,
-  "checkout_store": 4.1,
-  "dataset": 0.8,
-  "poll": 0.7,
-  "wait_origin": 11.9,
-  "text_collect": 11.7,
-  "forecast": 7.9,
-  "threat_type": 14.8,
-  "verify": 19.8,
-  "build_site": 137.0
+  "setup": 30.0,
+  "checkout_store": 6.2,
+  "dataset": 0.9,
+  "poll": 0.8,
+  "wait_origin": 27.5,
+  "text_collect": 13.7,
+  "forecast": 9.9,
+  "threat_type": 24.1,
+  "verify": 28.6,
+  "build_site": 168.0
  },
  "failed_steps": [],
- "elapsed_s": 229.8,
+ "elapsed_s": 312.2,
  "run": {
-  "id": "46306025016",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46306025016",
-  "event": "workflow_dispatch",
-  "trigger": "pinger",
+  "id": "46306907097",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46306907097",
+  "event": "schedule",
+  "trigger": "schedule",
   "hop": "0",
   "ref": "main",
   "sha": "eb76c1a7b032959e7e130a7ad5f29b97ede49152"
