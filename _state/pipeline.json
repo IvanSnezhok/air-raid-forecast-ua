@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-11-30T07:04:20+00:00",
+ "updated_at": "2026-11-30T07:16:47+00:00",
  "source": "pipeline",
- "origin": "2026-11-30T07:02Z",
- "issued_at": "2026-11-30T07:02:19Z",
- "last_poll": "2026-11-30T07:01:47Z",
- "dataset_end": "2026-11-29T06:17Z",
- "record_complete_until": "2026-11-30T07:01Z",
+ "origin": "2026-11-30T07:13Z",
+ "issued_at": "2026-11-30T07:13:25Z",
+ "last_poll": "2026-11-30T07:12:10Z",
+ "dataset_end": "2026-11-30T06:51Z",
+ "record_complete_until": "2026-11-30T06:51Z",
  "model": {
   "trained_until": "2026-11-29T06:00:00+00:00",
   "trained_at": "2026-11-29T13:46:07.397286+00:00",
@@ -18,88 +18,87 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 25,
+  "n_active": 23,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-11-30T07:02Z",
+ "threat_type_origin": "2026-11-30T07:13Z",
  "verification": {
-  "n_verified": 182304,
-  "pending": 3360,
+  "n_verified": 180960,
+  "pending": 4704,
   "by_label_source": {
-   "dataset": 156480,
-   "store": 25824
+   "dataset": 180960
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2976,
-     "n_origins": 124,
-     "brier_model": 0.1553748116733871,
-     "brier_clim": 0.2093809758568548,
-     "skill_vs_clim": 0.25793252688052004,
-     "hit_rate_at_0.5": 0.7923387096774194
+     "n": 2808,
+     "n_origins": 117,
+     "brier_model": 0.25480504094729345,
+     "brier_clim": 0.21276441084045586,
+     "skill_vs_clim": -0.1975923978111278,
+     "hit_rate_at_0.5": 0.6801994301994302
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 2688,
-     "n_origins": 112,
-     "brier_model": 0.19406425548363093,
-     "brier_clim": 0.19247802209449402,
-     "skill_vs_clim": -0.008241114345814315,
-     "hit_rate_at_0.5": 0.7020089285714286
+     "n": 2520,
+     "n_origins": 105,
+     "brier_model": 0.20203413052380953,
+     "brier_clim": 0.195501535,
+     "skill_vs_clim": -0.03341454850372161,
+     "hit_rate_at_0.5": 0.6535714285714286
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20328,
-     "n_origins": 847,
-     "brier_model": 0.18442878682408498,
-     "brier_clim": 0.18665167289994097,
-     "skill_vs_clim": 0.011909274861134689,
-     "hit_rate_at_0.5": 0.7605765446674537
+     "n": 20160,
+     "n_origins": 840,
+     "brier_model": 0.19985113744543653,
+     "brier_clim": 0.18848469481051586,
+     "skill_vs_clim": -0.060304326812038456,
+     "hit_rate_at_0.5": 0.7428571428571429
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 20040,
-     "n_origins": 835,
-     "brier_model": 0.1668497413478044,
-     "brier_clim": 0.17340322704341318,
-     "skill_vs_clim": 0.03779333180441946,
-     "hit_rate_at_0.5": 0.7388223552894212
+     "n": 19872,
+     "n_origins": 828,
+     "brier_model": 0.16915463036936396,
+     "brier_clim": 0.17504658469655796,
+     "skill_vs_clim": 0.03365935038040113,
+     "hit_rate_at_0.5": 0.7300221417069244
     }
    ]
   }
  },
  "calibration": {
-  "n_active": 1,
-  "fitted_at": "2026-11-30T07:02:33+00:00",
+  "n_active": 0,
+  "fitted_at": "2026-11-30T07:13:50+00:00",
   "applied_to_this_forecast": 1
  },
  "steps_s": {
-  "setup": 18.0,
-  "checkout_store": 3.4,
-  "dataset": 0.6,
-  "poll": 0.6,
-  "wait_origin": 13.7,
-  "text_collect": 10.5,
-  "forecast": 6.9,
-  "threat_type": 13.0,
-  "verify": 16.6,
-  "build_site": 91.5
+  "setup": 35.3,
+  "checkout_store": 5.0,
+  "dataset": 1.5,
+  "poll": 0.9,
+  "wait_origin": 51.0,
+  "text_collect": 13.3,
+  "forecast": 10.5,
+  "threat_type": 23.7,
+  "verify": 28.4,
+  "build_site": 148.4
  },
  "failed_steps": [],
- "elapsed_s": 176.0,
+ "elapsed_s": 320.2,
  "run": {
-  "id": "46370568797",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46370568797",
+  "id": "46371804552",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46371804552",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
