@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-02T00:04:44+00:00",
+ "updated_at": "2026-12-02T00:16:38+00:00",
  "source": "pipeline",
- "origin": "2026-12-02T00:02Z",
- "issued_at": "2026-12-02T00:02:20Z",
- "last_poll": "2026-12-02T00:01:53Z",
+ "origin": "2026-12-02T00:13Z",
+ "issued_at": "2026-12-02T00:13:22Z",
+ "last_poll": "2026-12-02T00:12:03Z",
  "dataset_end": "2026-12-01T14:50Z",
- "record_complete_until": "2026-12-02T00:01Z",
+ "record_complete_until": "2026-12-02T00:12Z",
  "model": {
   "trained_until": "2026-12-01T14:00:00+00:00",
   "trained_at": "2026-12-01T23:04:21.300166+00:00",
@@ -18,88 +18,88 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 24,
+  "n_active": 28,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-02T00:02Z",
+ "threat_type_origin": "2026-12-02T00:13Z",
  "verification": {
-  "n_verified": 183312,
-  "pending": 2736,
+  "n_verified": 183360,
+  "pending": 2688,
   "by_label_source": {
-   "dataset": 173856,
-   "store": 9456
+   "dataset": 173664,
+   "store": 9696
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2688,
-     "n_origins": 112,
-     "brier_model": 0.20627520639136904,
-     "brier_clim": 0.19443662202008932,
-     "skill_vs_clim": -0.060886597639289164,
-     "hit_rate_at_0.5": 0.7481398809523809
+     "n": 2712,
+     "n_origins": 113,
+     "brier_model": 0.20367047281710915,
+     "brier_clim": 0.19328492723820062,
+     "skill_vs_clim": -0.053731792371526144,
+     "hit_rate_at_0.5": 0.7503687315634219
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 2448,
-     "n_origins": 102,
-     "brier_model": 0.19940527855392154,
-     "brier_clim": 0.1974422008864379,
-     "skill_vs_clim": -0.009942543481941568,
-     "hit_rate_at_0.5": 0.7046568627450981
+     "n": 2472,
+     "n_origins": 103,
+     "brier_model": 0.1995387749312298,
+     "brier_clim": 0.1979659883050162,
+     "skill_vs_clim": -0.007944731515144632,
+     "hit_rate_at_0.5": 0.7030744336569579
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20280,
-     "n_origins": 845,
-     "brier_model": 0.20700073999358976,
-     "brier_clim": 0.19080203128599604,
-     "skill_vs_clim": -0.08489798876047194,
-     "hit_rate_at_0.5": 0.7371301775147929
+     "n": 20328,
+     "n_origins": 847,
+     "brier_model": 0.20670275263626525,
+     "brier_clim": 0.19063259411157024,
+     "skill_vs_clim": -0.08429911264434531,
+     "hit_rate_at_0.5": 0.7375049193231011
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 20040,
-     "n_origins": 835,
-     "brier_model": 0.17771206690618763,
-     "brier_clim": 0.18192142654441118,
-     "skill_vs_clim": 0.023138338997116148,
-     "hit_rate_at_0.5": 0.7219560878243513
+     "n": 20088,
+     "n_origins": 837,
+     "brier_model": 0.17771382253385107,
+     "brier_clim": 0.1819985153195938,
+     "skill_vs_clim": 0.02354246010314265,
+     "hit_rate_at_0.5": 0.7219235364396654
     }
    ]
   }
  },
  "calibration": {
   "n_active": 1,
-  "fitted_at": "2026-12-02T00:02:39+00:00",
+  "fitted_at": "2026-12-02T00:13:48+00:00",
   "applied_to_this_forecast": 1
  },
  "steps_s": {
-  "setup": 22.7,
-  "checkout_store": 3.4,
-  "dataset": 0.6,
-  "poll": 0.6,
-  "wait_origin": 8.3,
-  "text_collect": 10.5,
-  "forecast": 8.0,
-  "threat_type": 18.2,
-  "verify": 20.8,
-  "build_site": 104.3
+  "setup": 30.0,
+  "checkout_store": 4.0,
+  "dataset": 0.9,
+  "poll": 0.8,
+  "wait_origin": 58.0,
+  "text_collect": 10.8,
+  "forecast": 10.0,
+  "threat_type": 24.4,
+  "verify": 28.1,
+  "build_site": 142.1
  },
  "failed_steps": [],
- "elapsed_s": 198.5,
+ "elapsed_s": 310.3,
  "run": {
-  "id": "46775146951",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46775146951",
+  "id": "46776655967",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/46776655967",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
