@@ -1,105 +1,104 @@
 {
- "updated_at": "2026-12-04T16:14:32+00:00",
+ "updated_at": "2026-12-04T16:25:03+00:00",
  "source": "pipeline",
- "origin": "2026-12-04T16:12Z",
- "issued_at": "2026-12-04T16:12:19Z",
- "last_poll": "2026-12-04T16:11:54Z",
- "dataset_end": "2026-12-03T16:46Z",
- "record_complete_until": "2026-12-04T16:11Z",
+ "origin": "2026-12-04T16:22Z",
+ "issued_at": "2026-12-04T16:22:18Z",
+ "last_poll": "2026-12-04T16:22:00Z",
+ "dataset_end": "2026-12-04T15:59Z",
+ "record_complete_until": "2026-12-04T15:59Z",
  "model": {
   "trained_until": "2026-12-04T14:00:00+00:00",
   "trained_at": "2026-12-04T14:27:51.434597+00:00",
   "holdout": true,
   "code_version": "96bc342478d9",
-  "served": "lightgbm",
-  "text_status": "text model unavailable: no saved text model in var/models/text and training is off (AIRRAID_TEXT_TRAIN=0)"
+  "served": "lightgbm,lightgbm_text",
+  "text_status": "ok"
  },
  "raions": {
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 27,
+  "n_active": 28,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-04T16:12Z",
+ "threat_type_origin": "2026-12-04T16:22Z",
  "verification": {
-  "n_verified": 182352,
-  "pending": 2544,
+  "n_verified": 181344,
+  "pending": 3744,
   "by_label_source": {
-   "dataset": 159456,
-   "store": 22896
+   "dataset": 181344
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2736,
-     "n_origins": 114,
-     "brier_model": 0.1479416461476608,
-     "brier_clim": 0.19820167277046782,
-     "skill_vs_clim": 0.25358023431523624,
-     "hit_rate_at_0.5": 0.8000730994152047
+     "n": 2616,
+     "n_origins": 109,
+     "brier_model": 0.2787367452943425,
+     "brier_clim": 0.1955511362882263,
+     "skill_vs_clim": -0.4253905683447805,
+     "hit_rate_at_0.5": 0.7025993883792049
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 2520,
-     "n_origins": 105,
-     "brier_model": 0.17405480205158733,
-     "brier_clim": 0.18026487846825395,
-     "skill_vs_clim": 0.03444973013842112,
-     "hit_rate_at_0.5": 0.7357142857142858
+     "n": 2400,
+     "n_origins": 100,
+     "brier_model": 0.3266557287708333,
+     "brier_clim": 0.3847072001583334,
+     "skill_vs_clim": 0.15089780322179547,
+     "hit_rate_at_0.5": 0.5179166666666667
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20040,
-     "n_origins": 835,
-     "brier_model": 0.1789945263003992,
-     "brier_clim": 0.21610410899051896,
-     "skill_vs_clim": 0.17172085650508317,
-     "hit_rate_at_0.5": 0.744560878243513
+     "n": 19896,
+     "n_origins": 829,
+     "brier_model": 0.19647447518244873,
+     "brier_clim": 0.21592835418526338,
+     "skill_vs_clim": 0.09009413829053459,
+     "hit_rate_at_0.5": 0.7313530357860877
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 19824,
-     "n_origins": 826,
-     "brier_model": 0.23275135768412028,
-     "brier_clim": 0.24278865475786926,
-     "skill_vs_clim": 0.04134170554122096,
-     "hit_rate_at_0.5": 0.6657082324455206
+     "n": 19680,
+     "n_origins": 820,
+     "brier_model": 0.25317682974085365,
+     "brier_clim": 0.26939037285213413,
+     "skill_vs_clim": 0.06018605245473985,
+     "hit_rate_at_0.5": 0.6357215447154472
     }
    ]
   }
  },
  "calibration": {
-  "n_active": 1,
-  "fitted_at": "2026-12-04T16:12:34+00:00",
+  "n_active": 4,
+  "fitted_at": "2026-12-04T16:22:34+00:00",
   "applied_to_this_forecast": 1
  },
  "steps_s": {
-  "setup": 20.8,
-  "checkout_store": 4.9,
-  "dataset": 0.8,
+  "setup": 26.8,
+  "checkout_store": 3.5,
+  "dataset": 1.1,
   "poll": 0.7,
-  "wait_origin": 6.6,
-  "text_collect": 12.5,
-  "forecast": 5.3,
-  "threat_type": 14.2,
-  "verify": 17.2,
-  "build_site": 101.1
+  "wait_origin": 1.6,
+  "text_collect": 9.6,
+  "forecast": 6.7,
+  "threat_type": 15.7,
+  "verify": 19.6,
+  "build_site": 129.0
  },
  "failed_steps": [],
- "elapsed_s": 185.8,
+ "elapsed_s": 215.2,
  "run": {
-  "id": "47373103114",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47373103114",
+  "id": "47374969467",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47374969467",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
