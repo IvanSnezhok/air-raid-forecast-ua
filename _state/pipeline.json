@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-06T08:05:35+00:00",
+ "updated_at": "2026-12-06T08:14:53+00:00",
  "source": "pipeline",
- "origin": "2026-12-06T08:02Z",
- "issued_at": "2026-12-06T08:02:20Z",
- "last_poll": "2026-12-06T08:01:56Z",
- "dataset_end": "2026-12-05T07:49Z",
- "record_complete_until": "2026-12-06T08:01Z",
+ "origin": "2026-12-06T08:12Z",
+ "issued_at": "2026-12-06T08:12:18Z",
+ "last_poll": "2026-12-06T08:11:57Z",
+ "dataset_end": "2026-12-06T07:23Z",
+ "record_complete_until": "2026-12-06T07:23Z",
  "model": {
   "trained_until": "2026-12-05T07:00:00+00:00",
   "trained_at": "2026-12-05T13:43:54.841061+00:00",
@@ -18,88 +18,87 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 29,
+  "n_active": 27,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-06T08:02Z",
+ "threat_type_origin": "2026-12-06T08:12Z",
  "verification": {
-  "n_verified": 182592,
-  "pending": 3264,
+  "n_verified": 181584,
+  "pending": 4464,
   "by_label_source": {
-   "dataset": 157008,
-   "store": 25584
+   "dataset": 181584
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2952,
-     "n_origins": 123,
-     "brier_model": 0.1569389376084011,
-     "brier_clim": 0.25210729845528457,
-     "skill_vs_clim": 0.3774914944152763,
-     "hit_rate_at_0.5": 0.7913279132791328
+     "n": 2808,
+     "n_origins": 117,
+     "brier_model": 0.16736341144586894,
+     "brier_clim": 0.19335096009259262,
+     "skill_vs_clim": 0.13440610087624427,
+     "hit_rate_at_0.5": 0.7695868945868946
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 2712,
-     "n_origins": 113,
-     "brier_model": 0.24804924414085547,
-     "brier_clim": 0.2698970234292035,
-     "skill_vs_clim": 0.08094857442575287,
-     "hit_rate_at_0.5": 0.5759587020648967
+     "n": 2568,
+     "n_origins": 107,
+     "brier_model": 0.24361214673676013,
+     "brier_clim": 0.23006708184968847,
+     "skill_vs_clim": -0.05887441514088998,
+     "hit_rate_at_0.5": 0.5817757009345794
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20040,
-     "n_origins": 835,
-     "brier_model": 0.20535718256586827,
-     "brier_clim": 0.22122387443762476,
-     "skill_vs_clim": 0.07172233065753575,
-     "hit_rate_at_0.5": 0.726996007984032
+     "n": 19896,
+     "n_origins": 829,
+     "brier_model": 0.20534327103789704,
+     "brier_clim": 0.20884518058906315,
+     "skill_vs_clim": 0.016767969178358433,
+     "hit_rate_at_0.5": 0.7252714113389626
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 19800,
-     "n_origins": 825,
-     "brier_model": 0.25981095275454547,
-     "brier_clim": 0.2745258600328283,
-     "skill_vs_clim": 0.053601169946332905,
-     "hit_rate_at_0.5": 0.5968181818181818
+     "n": 19656,
+     "n_origins": 819,
+     "brier_model": 0.2591055329599104,
+     "brier_clim": 0.2678053093284493,
+     "skill_vs_clim": 0.03248545142870596,
+     "hit_rate_at_0.5": 0.5984940984940985
     }
    ]
   }
  },
  "calibration": {
-  "n_active": 3,
-  "fitted_at": "2026-12-06T08:02:45+00:00",
+  "n_active": 4,
+  "fitted_at": "2026-12-06T08:12:37+00:00",
   "applied_to_this_forecast": 3
  },
  "steps_s": {
-  "setup": 26.2,
-  "checkout_store": 3.7,
+  "setup": 23.8,
+  "checkout_store": 3.9,
   "dataset": 0.7,
-  "poll": 0.9,
-  "wait_origin": 4.9,
-  "text_collect": 10.2,
-  "forecast": 8.5,
-  "threat_type": 23.7,
-  "verify": 27.6,
-  "build_site": 143.0
+  "poll": 0.7,
+  "wait_origin": 4.4,
+  "text_collect": 10.0,
+  "forecast": 6.7,
+  "threat_type": 18.3,
+  "verify": 21.8,
+  "build_site": 114.3
  },
  "failed_steps": [],
- "elapsed_s": 250.7,
+ "elapsed_s": 205.7,
  "run": {
-  "id": "47625698097",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47625698097",
+  "id": "47626565518",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47626565518",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
