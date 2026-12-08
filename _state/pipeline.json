@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-08T03:55:29+00:00",
+ "updated_at": "2026-12-08T04:06:31+00:00",
  "source": "pipeline",
- "origin": "2026-12-08T03:52Z",
- "issued_at": "2026-12-08T03:52:21Z",
- "last_poll": "2026-12-08T03:51:55Z",
+ "origin": "2026-12-08T04:03Z",
+ "issued_at": "2026-12-08T04:03:22Z",
+ "last_poll": "2026-12-08T04:02:04Z",
  "dataset_end": "2026-12-07T08:35Z",
- "record_complete_until": "2026-12-08T03:51Z",
+ "record_complete_until": "2026-12-08T04:02Z",
  "model": {
   "trained_until": "2026-12-07T08:00:00+00:00",
   "trained_at": "2026-12-07T16:08:29.384548+00:00",
@@ -18,88 +18,88 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 29,
+  "n_active": 24,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-08T03:52Z",
+ "threat_type_origin": "2026-12-08T04:03Z",
  "verification": {
-  "n_verified": 181008,
-  "pending": 3312,
+  "n_verified": 181152,
+  "pending": 3168,
   "by_label_source": {
-   "dataset": 163344,
-   "store": 17664
+   "dataset": 163152,
+   "store": 18000
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2616,
-     "n_origins": 109,
-     "brier_model": 0.15028776291666668,
-     "brier_clim": 0.24812198362385318,
-     "skill_vs_clim": 0.39429888185764617,
-     "hit_rate_at_0.5": 0.7912844036697247
+     "n": 2640,
+     "n_origins": 110,
+     "brier_model": 0.1486795236060606,
+     "brier_clim": 0.24873661100378786,
+     "skill_vs_clim": 0.4022611990809971,
+     "hit_rate_at_0.5": 0.793939393939394
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 2376,
-     "n_origins": 99,
-     "brier_model": 0.22298619412037035,
-     "brier_clim": 0.2267816114856902,
-     "skill_vs_clim": 0.016736001391185695,
-     "hit_rate_at_0.5": 0.6599326599326599
+     "n": 2400,
+     "n_origins": 100,
+     "brier_model": 0.2230577619916667,
+     "brier_clim": 0.2265689509875,
+     "skill_vs_clim": 0.01549722051732949,
+     "hit_rate_at_0.5": 0.6608333333333334
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20088,
-     "n_origins": 837,
-     "brier_model": 0.18695025204500199,
-     "brier_clim": 0.19331024352200318,
-     "skill_vs_clim": 0.03290043694077327,
-     "hit_rate_at_0.5": 0.754778972520908
+     "n": 20112,
+     "n_origins": 838,
+     "brier_model": 0.18668659884049324,
+     "brier_clim": 0.1933718658900159,
+     "skill_vs_clim": 0.03457207706381149,
+     "hit_rate_at_0.5": 0.7551213206046141
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 19848,
-     "n_origins": 827,
-     "brier_model": 0.24006725073004834,
-     "brier_clim": 0.25009987174022574,
-     "skill_vs_clim": 0.04011445883746034,
-     "hit_rate_at_0.5": 0.6175937122128174
+     "n": 19872,
+     "n_origins": 828,
+     "brier_model": 0.23990930474537037,
+     "brier_clim": 0.24985963355424717,
+     "skill_vs_clim": 0.03982367486629845,
+     "hit_rate_at_0.5": 0.618005233494364
     }
    ]
   }
  },
  "calibration": {
   "n_active": 4,
-  "fitted_at": "2026-12-08T03:52:46+00:00",
-  "applied_to_this_forecast": 3
+  "fitted_at": "2026-12-08T04:03:47+00:00",
+  "applied_to_this_forecast": 4
  },
  "steps_s": {
-  "setup": 25.5,
-  "checkout_store": 3.3,
-  "dataset": 0.7,
-  "poll": 0.7,
-  "wait_origin": 6.2,
-  "text_collect": 10.5,
-  "forecast": 8.5,
-  "threat_type": 24.3,
+  "setup": 27.0,
+  "checkout_store": 3.7,
+  "dataset": 1.1,
+  "poll": 0.8,
+  "wait_origin": 57.5,
+  "text_collect": 11.9,
+  "forecast": 8.7,
+  "threat_type": 24.1,
   "verify": 27.4,
-  "build_site": 136.3
+  "build_site": 136.4
  },
  "failed_steps": [],
- "elapsed_s": 244.7,
+ "elapsed_s": 300.3,
  "run": {
-  "id": "47982027146",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47982027146",
+  "id": "47983273718",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/47983273718",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
