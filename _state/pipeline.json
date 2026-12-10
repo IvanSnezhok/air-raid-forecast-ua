@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-10T14:56:49+00:00",
+ "updated_at": "2026-12-10T15:15:01+00:00",
  "source": "pipeline",
- "origin": "2026-12-10T14:53Z",
- "issued_at": "2026-12-10T14:53:22Z",
- "last_poll": "2026-12-10T14:52:01Z",
+ "origin": "2026-12-10T15:12Z",
+ "issued_at": "2026-12-10T15:12:18Z",
+ "last_poll": "2026-12-10T15:11:55Z",
  "dataset_end": "2026-12-10T14:13Z",
- "record_complete_until": "2026-12-10T14:52Z",
+ "record_complete_until": "2026-12-10T15:11Z",
  "model": {
-  "trained_until": "2026-12-09T11:00:00+00:00",
-  "trained_at": "2026-12-09T18:22:11.758658+00:00",
+  "trained_until": "2026-12-10T14:00:00+00:00",
+  "trained_at": "2026-12-10T15:00:32.132038+00:00",
   "holdout": true,
   "code_version": "96bc342478d9",
   "served": "lightgbm,lightgbm_text",
@@ -18,18 +18,18 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 36,
+  "n_active": 38,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-10T14:53Z",
+ "threat_type_origin": "2026-12-10T15:12Z",
  "verification": {
   "n_verified": 184416,
   "pending": 2784,
   "by_label_source": {
-   "dataset": 183504,
-   "store": 912
+   "dataset": 183312,
+   "store": 1104
   },
   "windows": {
    "24h": [
@@ -38,68 +38,68 @@
      "horizon_h": 1,
      "n": 2640,
      "n_origins": 110,
-     "brier_model": 0.16385416488636362,
-     "brier_clim": 0.18434228428787877,
-     "skill_vs_clim": 0.11114172464913052,
-     "hit_rate_at_0.5": 0.7651515151515151
+     "brier_model": 0.16354510559848487,
+     "brier_clim": 0.18444475143560604,
+     "skill_vs_clim": 0.11331114425567013,
+     "hit_rate_at_0.5": 0.7666666666666667
     },
     {
      "target": "onset",
      "horizon_h": 3,
      "n": 2424,
      "n_origins": 101,
-     "brier_model": 0.20493367995462047,
-     "brier_clim": 0.19077283698844885,
-     "skill_vs_clim": -0.07422882203627901,
-     "hit_rate_at_0.5": 0.6811056105610561
+     "brier_model": 0.20484535346947197,
+     "brier_clim": 0.19042038489273927,
+     "skill_vs_clim": -0.07575327917154495,
+     "hit_rate_at_0.5": 0.6806930693069307
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 20520,
-     "n_origins": 855,
-     "brier_model": 0.17932946757212476,
-     "brier_clim": 0.1671955593576998,
-     "skill_vs_clim": -0.07257314883863364,
-     "hit_rate_at_0.5": 0.7651072124756335
+     "n": 20496,
+     "n_origins": 854,
+     "brier_model": 0.17927195842066745,
+     "brier_clim": 0.16710836337626853,
+     "skill_vs_clim": -0.07278866717766141,
+     "hit_rate_at_0.5": 0.7652712724434035
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 20304,
-     "n_origins": 846,
-     "brier_model": 0.22123349212667454,
-     "brier_clim": 0.22146320513494874,
-     "skill_vs_clim": 0.001037251348973478,
-     "hit_rate_at_0.5": 0.6429275019700552
+     "n": 20280,
+     "n_origins": 845,
+     "brier_model": 0.22117391409566078,
+     "brier_clim": 0.22147421123126235,
+     "skill_vs_clim": 0.0013559011405078758,
+     "hit_rate_at_0.5": 0.6428994082840237
     }
    ]
   }
  },
  "calibration": {
   "n_active": 2,
-  "fitted_at": "2026-12-10T14:53:46+00:00",
-  "applied_to_this_forecast": 0
+  "fitted_at": "2026-12-10T15:12:34+00:00",
+  "applied_to_this_forecast": 2
  },
  "steps_s": {
-  "setup": 26.2,
-  "checkout_store": 3.7,
-  "dataset": 0.9,
-  "poll": 1.1,
-  "wait_origin": 60.3,
-  "text_collect": 12.2,
-  "forecast": 8.0,
-  "threat_type": 23.1,
-  "verify": 28.1,
-  "build_site": 155.2
+  "setup": 25.3,
+  "checkout_store": 2.9,
+  "dataset": 0.6,
+  "poll": 0.7,
+  "wait_origin": 6.1,
+  "text_collect": 10.2,
+  "forecast": 6.1,
+  "threat_type": 15.8,
+  "verify": 19.7,
+  "build_site": 126.8
  },
  "failed_steps": [],
- "elapsed_s": 320.3,
+ "elapsed_s": 215.1,
  "run": {
-  "id": "48572885840",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/48572885840",
+  "id": "48577073077",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/48577073077",
   "event": "workflow_dispatch",
   "trigger": "pinger",
   "hop": "0",
