@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-10T11:06:42+00:00",
+ "updated_at": "2026-12-10T11:20:50+00:00",
  "source": "pipeline",
- "origin": "2026-12-10T11:03Z",
- "issued_at": "2026-12-10T11:03:25Z",
- "last_poll": "2026-12-10T11:02:01Z",
+ "origin": "2026-12-10T11:17Z",
+ "issued_at": "2026-12-10T11:17:25Z",
+ "last_poll": "2026-12-10T11:16:27Z",
  "dataset_end": "2026-12-09T11:37Z",
- "record_complete_until": "2026-12-10T11:02Z",
+ "record_complete_until": "2026-12-10T11:16Z",
  "model": {
   "trained_until": "2026-12-09T11:00:00+00:00",
   "trained_at": "2026-12-09T18:22:11.758658+00:00",
@@ -18,40 +18,40 @@
   "models_source": "saved",
   "tier": "history",
   "n_raions": 119,
-  "n_active": 31,
+  "n_active": 28,
   "methods": {
    "lightgbm": 952
   }
  },
- "threat_type_origin": "2026-12-10T11:03Z",
+ "threat_type_origin": "2026-12-10T11:17Z",
  "verification": {
-  "n_verified": 184080,
-  "pending": 2928,
+  "n_verified": 184128,
+  "pending": 2880,
   "by_label_source": {
-   "dataset": 161088,
-   "store": 22992
+   "dataset": 160896,
+   "store": 23232
   },
   "windows": {
    "24h": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 2736,
-     "n_origins": 114,
-     "brier_model": 0.1593065901973684,
-     "brier_clim": 0.2528609615533626,
-     "skill_vs_clim": 0.36998345170118685,
-     "hit_rate_at_0.5": 0.7759502923976608
+     "n": 2712,
+     "n_origins": 113,
+     "brier_model": 0.15708621452064897,
+     "brier_clim": 0.2514395660176991,
+     "skill_vs_clim": 0.3752526024102687,
+     "hit_rate_at_0.5": 0.778023598820059
     },
     {
      "target": "onset",
      "horizon_h": 3,
      "n": 2472,
      "n_origins": 103,
-     "brier_model": 0.20639963345873785,
-     "brier_clim": 0.23898253985032364,
-     "skill_vs_clim": 0.13634011259564272,
-     "hit_rate_at_0.5": 0.68042071197411
+     "brier_model": 0.20498202411003236,
+     "brier_clim": 0.2373712637621359,
+     "skill_vs_clim": 0.1364497081018199,
+     "hit_rate_at_0.5": 0.6844660194174758
     }
    ],
    "7d": [
@@ -60,48 +60,48 @@
      "horizon_h": 1,
      "n": 20544,
      "n_origins": 856,
-     "brier_model": 0.18168455501849687,
-     "brier_clim": 0.17597838683070482,
-     "skill_vs_clim": -0.03242539206409201,
-     "hit_rate_at_0.5": 0.7632398753894081
+     "brier_model": 0.1816320717138824,
+     "brier_clim": 0.17592933129429517,
+     "skill_vs_clim": -0.03241494967117031,
+     "hit_rate_at_0.5": 0.7633372274143302
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 20280,
-     "n_origins": 845,
-     "brier_model": 0.22309658948767258,
-     "brier_clim": 0.22901032331706114,
-     "skill_vs_clim": 0.02582300109327862,
-     "hit_rate_at_0.5": 0.6393491124260355
+     "n": 20304,
+     "n_origins": 846,
+     "brier_model": 0.2228251370995863,
+     "brier_clim": 0.22880301924793145,
+     "skill_vs_clim": 0.026126762522602487,
+     "hit_rate_at_0.5": 0.639775413711584
     }
    ]
   }
  },
  "calibration": {
   "n_active": 1,
-  "fitted_at": "2026-12-10T11:03:48+00:00",
+  "fitted_at": "2026-12-10T11:17:51+00:00",
   "applied_to_this_forecast": 1
  },
  "steps_s": {
-  "setup": 27.0,
-  "checkout_store": 4.7,
-  "dataset": 1.1,
-  "poll": 1.1,
-  "wait_origin": 59.8,
-  "text_collect": 14.8,
-  "forecast": 8.7,
-  "threat_type": 22.0,
-  "verify": 28.2,
-  "build_site": 146.4
+  "setup": 28.4,
+  "checkout_store": 4.4,
+  "dataset": 1.3,
+  "poll": 0.8,
+  "wait_origin": 33.8,
+  "text_collect": 15.1,
+  "forecast": 8.8,
+  "threat_type": 24.4,
+  "verify": 28.4,
+  "build_site": 151.3
  },
  "failed_steps": [],
- "elapsed_s": 315.8,
+ "elapsed_s": 298.7,
  "run": {
-  "id": "48531042583",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/48531042583",
-  "event": "workflow_dispatch",
-  "trigger": "pinger",
+  "id": "48533580338",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/48533580338",
+  "event": "schedule",
+  "trigger": "schedule",
   "hop": "0",
   "ref": "main",
   "sha": "eb76c1a7b032959e7e130a7ad5f29b97ede49152"
