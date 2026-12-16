@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-16T10:22:43+00:00",
+ "updated_at": "2026-12-16T20:01:19+00:00",
  "source": "pipeline",
- "origin": "2026-12-16T10:21Z",
- "issued_at": "2026-12-16T10:21:33Z",
- "last_poll": "2026-12-16T10:20:20Z",
- "dataset_end": "2026-12-15T18:56Z",
- "record_complete_until": "2026-12-15T18:56Z",
+ "origin": "2026-12-16T19:59Z",
+ "issued_at": "2026-12-16T19:59:36Z",
+ "last_poll": "2026-12-16T19:58:17Z",
+ "dataset_end": "2026-12-16T11:08Z",
+ "record_complete_until": "2026-12-16T11:08Z",
  "model": {
-  "trained_until": "2026-12-15T18:00:00+00:00",
-  "trained_at": "2026-12-16T00:43:04.421839+00:00",
+  "trained_until": "2026-12-16T11:00:00+00:00",
+  "trained_at": "2026-12-16T15:39:04.979552+00:00",
   "holdout": true,
   "code_version": "96bc342478d9",
   "served": "lightgbm,lightgbm_text",
@@ -18,17 +18,17 @@
   "models_source": "saved",
   "tier": "live_state",
   "n_raions": 119,
-  "n_active": 32,
+  "n_active": 26,
   "methods": {
    "lightgbm_state": 952
   }
  },
- "threat_type_origin": "2026-12-16T10:21Z",
+ "threat_type_origin": "2026-12-16T19:59Z",
  "verification": {
-  "n_verified": 72192,
+  "n_verified": 63360,
   "pending": 384,
   "by_label_source": {
-   "dataset": 72192
+   "dataset": 63360
   },
   "windows": {
    "24h": [
@@ -37,68 +37,68 @@
      "horizon_h": 1,
      "n": 24,
      "n_origins": 1,
-     "brier_model": 0.17414065041666668,
-     "brier_clim": 0.2304978325,
-     "skill_vs_clim": 0.24450200451812631,
-     "hit_rate_at_0.5": 0.8333333333333334
+     "brier_model": 0.13986417750000002,
+     "brier_clim": 0.12292984791666667,
+     "skill_vs_clim": -0.1377560443645307,
+     "hit_rate_at_0.5": 0.75
     },
     {
      "target": "onset",
      "horizon_h": 3,
      "n": 24,
      "n_origins": 1,
-     "brier_model": 0.11502531166666667,
-     "brier_clim": 0.1349402220833333,
-     "skill_vs_clim": 0.14758320469020747,
-     "hit_rate_at_0.5": 0.8333333333333334
+     "brier_model": 0.11887364541666667,
+     "brier_clim": 0.10724370833333334,
+     "skill_vs_clim": -0.10844400351380368,
+     "hit_rate_at_0.5": 0.875
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 8136,
-     "n_origins": 339,
-     "brier_model": 0.15724179536258603,
-     "brier_clim": 0.17210153475172074,
-     "skill_vs_clim": 0.08634286388306678,
-     "hit_rate_at_0.5": 0.7716322517207473
+     "n": 5976,
+     "n_origins": 249,
+     "brier_model": 0.15776555675535475,
+     "brier_clim": 0.17670846146753683,
+     "skill_vs_clim": 0.10719862849160777,
+     "hit_rate_at_0.5": 0.76690093708166
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 8136,
-     "n_origins": 339,
-     "brier_model": 0.19756477781833826,
-     "brier_clim": 0.19244177613077681,
-     "skill_vs_clim": -0.026621047625750682,
-     "hit_rate_at_0.5": 0.6969026548672567
+     "n": 5976,
+     "n_origins": 249,
+     "brier_model": 0.2005783200334672,
+     "brier_clim": 0.19641289481091032,
+     "skill_vs_clim": -0.02120749366566277,
+     "hit_rate_at_0.5": 0.6812248995983936
     }
    ]
   }
  },
  "calibration": {
   "n_active": 0,
-  "fitted_at": "2026-12-16T10:21:49+00:00",
+  "fitted_at": "2026-12-16T19:59:58+00:00",
   "applied_to_this_forecast": 0
  },
  "steps_s": {
-  "setup": 21.7,
-  "checkout_store": 3.9,
-  "dataset": 1.0,
-  "poll": 0.8,
-  "wait_origin": 40.5,
-  "text_collect": 26.9,
-  "forecast": 5.0,
-  "threat_type": 14.5,
-  "verify": 9.3,
-  "build_site": 45.2
+  "setup": 26.6,
+  "checkout_store": 4.8,
+  "dataset": 0.9,
+  "poll": 0.9,
+  "wait_origin": 44.1,
+  "text_collect": 27.5,
+  "forecast": 7.3,
+  "threat_type": 21.2,
+  "verify": 13.6,
+  "build_site": 67.7
  },
  "failed_steps": [],
- "elapsed_s": 170.4,
+ "elapsed_s": 216.9,
  "run": {
-  "id": "49773602687",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/49773602687",
+  "id": "49890816638",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/49890816638",
   "event": "schedule",
   "trigger": "schedule",
   "hop": "0",
