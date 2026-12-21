@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-21T00:48:23+00:00",
+ "updated_at": "2026-12-21T06:31:34+00:00",
  "source": "pipeline",
- "origin": "2026-12-21T00:47Z",
- "issued_at": "2026-12-21T00:47:24Z",
- "last_poll": "2026-12-21T00:46:51Z",
- "dataset_end": "2026-12-20T04:43Z",
- "record_complete_until": "2026-12-20T21:48Z",
+ "origin": "2026-12-21T06:30Z",
+ "issued_at": "2026-12-21T06:30:29Z",
+ "last_poll": "2026-12-21T06:29:08Z",
+ "dataset_end": "2026-12-21T05:56Z",
+ "record_complete_until": "2026-12-21T05:56Z",
  "model": {
   "trained_until": "2026-12-20T04:00:00+00:00",
   "trained_at": "2026-12-20T10:24:53.121496+00:00",
@@ -18,18 +18,17 @@
   "models_source": "saved",
   "tier": "live_state",
   "n_raions": 119,
-  "n_active": 30,
+  "n_active": 28,
   "methods": {
    "lightgbm_state": 952
   }
  },
- "threat_type_origin": "2026-12-21T00:47Z",
+ "threat_type_origin": "2026-12-21T06:30Z",
  "verification": {
-  "n_verified": 5136,
-  "pending": 432,
+  "n_verified": 5328,
+  "pending": 240,
   "by_label_source": {
-   "dataset": 4416,
-   "store": 720
+   "dataset": 5328
   },
   "windows": {
    "24h": [
@@ -38,68 +37,68 @@
      "horizon_h": 1,
      "n": 120,
      "n_origins": 5,
-     "brier_model": 0.20829999675,
-     "brier_clim": 0.3020471010833333,
-     "skill_vs_clim": 0.3103724683901832,
-     "hit_rate_at_0.5": 0.7666666666666667
+     "brier_model": 0.11815350166666667,
+     "brier_clim": 0.15650793441666666,
+     "skill_vs_clim": 0.24506382307679087,
+     "hit_rate_at_0.5": 0.875
     },
     {
      "target": "onset",
      "horizon_h": 3,
      "n": 120,
      "n_origins": 5,
-     "brier_model": 0.25301446783333337,
-     "brier_clim": 0.25198147191666664,
-     "skill_vs_clim": -0.004099491557094881,
-     "hit_rate_at_0.5": 0.55
+     "brier_model": 0.1590074916666667,
+     "brier_clim": 0.15688992424999998,
+     "skill_vs_clim": -0.013497153668660333,
+     "hit_rate_at_0.5": 0.7583333333333333
     }
    ],
    "7d": [
     {
      "target": "active",
      "horizon_h": 1,
-     "n": 600,
-     "n_origins": 25,
-     "brier_model": 0.19859306431666668,
-     "brier_clim": 0.20861806030000002,
-     "skill_vs_clim": 0.04805430540825206,
-     "hit_rate_at_0.5": 0.7066666666666667
+     "n": 648,
+     "n_origins": 27,
+     "brier_model": 0.17993758319444444,
+     "brier_clim": 0.17833830544753085,
+     "skill_vs_clim": -0.008967662571988111,
+     "hit_rate_at_0.5": 0.7191358024691358
     },
     {
      "target": "onset",
      "horizon_h": 3,
-     "n": 600,
-     "n_origins": 25,
-     "brier_model": 0.21671012530000003,
-     "brier_clim": 0.22401455011666666,
-     "skill_vs_clim": 0.03260692134891452,
-     "hit_rate_at_0.5": 0.6516666666666666
+     "n": 648,
+     "n_origins": 27,
+     "brier_model": 0.20269525158950616,
+     "brier_clim": 0.20951121425925925,
+     "skill_vs_clim": 0.0325326865860206,
+     "hit_rate_at_0.5": 0.683641975308642
     }
    ]
   }
  },
  "calibration": {
   "n_active": 0,
-  "fitted_at": "2026-12-21T00:47:46+00:00",
+  "fitted_at": "2026-12-21T06:30:51+00:00",
   "applied_to_this_forecast": 0
  },
  "steps_s": {
-  "setup": 26.5,
-  "checkout_store": 3.6,
+  "setup": 27.0,
+  "checkout_store": 3.7,
   "dataset": 0.9,
   "poll": 0.8,
-  "wait_origin": 9.6,
-  "text_collect": 14.9,
-  "forecast": 7.5,
-  "threat_type": 21.1,
-  "verify": 5.6,
-  "build_site": 32.0
+  "wait_origin": 53.5,
+  "text_collect": 18.9,
+  "forecast": 8.2,
+  "threat_type": 21.8,
+  "verify": 6.1,
+  "build_site": 37.0
  },
  "failed_steps": [],
- "elapsed_s": 124.8,
+ "elapsed_s": 179.8,
  "run": {
-  "id": "50703017653",
-  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/50703017653",
+  "id": "50743155750",
+  "url": "https://github.com/IvanSnezhok/air-raid-forecast-ua/actions/runs/50743155750",
   "event": "schedule",
   "trigger": "schedule",
   "hop": "0",
